@@ -16,6 +16,19 @@ public class MainActivity extends AppCompatActivity {
         setContentView(R.layout.activity_main);
     }
 
+    public void HandleAddition(View V){
+        EditText FirstNo = findViewById(R.id.editTextNumber);
+        EditText SecondNo = findViewById(R.id.editTextNumber2);
+        String first_num = FirstNo.getText().toString();
+        String second_num = SecondNo.getText().toString();
+
+        int sum = Integer.parseInt(first_num) + Integer.parseInt(second_num);
+//        Log.i(String.valueOf(sum));
+        TextView result = findViewById(R.id.Result);
+
+        result.setText(String.valueOf(sum));
+    }
+    
     public void HandleSubtraction(View v) {
         EditText FirstNo = findViewById(R.id.editTextNumber2);
         EditText SecondNo = findViewById(R.id.editTextNumber);
