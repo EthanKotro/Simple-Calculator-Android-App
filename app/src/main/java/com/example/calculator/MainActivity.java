@@ -30,8 +30,8 @@ public class MainActivity extends AppCompatActivity {
     }
     
     public void HandleSubtraction(View v) {
-        EditText FirstNo = findViewById(R.id.editTextNumber2);
-        EditText SecondNo = findViewById(R.id.editTextNumber);
+        EditText FirstNo = findViewById(R.id.editTextNumber);
+        EditText SecondNo = findViewById(R.id.editTextNumber2);
 
         String first_num = FirstNo.getText().toString();
         String second_num = SecondNo.getText().toString();
