@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="add">Add</string>
+    <string name="subtract">Subtract</string>
+    <string name="No1">Enter No</string>
+    <string name="No2">Enter No</string>
+    <string name="FirstNumber">First Number:</string>
+    <string name="SecondNumber">Second Number:</string>
+    <string name="Result">Result:</string>
+
+</resources>
